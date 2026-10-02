@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=7dd3fc&height=200&section=header&text=Tanvi%20Bhageshwar&fontSize=45&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=B.Tech%20Computer%20Science%20(Data%20Science)%20Student&descAlignY=55&descSize=18" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=7DD3FC&center=true&vCenter=true&width=600&lines=Building+scalable+AI-powered+full-stack+apps;NLP+%2B+Anomaly+Detection+%2B+Systems+Design;Hackathon+Finalist+%40+Aarohan+2.0;Open+to+Software+Engineering+Internships" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=7DD3FC&center=true&vCenter=true&width=700&lines=Building+scalable+AI-powered+full-stack+apps;1st+Place+Winner+%40+Forge+Pre-Hackathon+x+Inkloom+Art;Hackathon+Finalist+%40+Aarohan+2.0;NLP+%2B+Anomaly+Detection+%2B+Systems+Design;Open+to+Software+Engineering+Internships" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -27,24 +27,71 @@ const tanvi = {
   university: "Usha Mittal Institute of Technology",
   stack: {
     languages: ["Java", "Python", "C", "JavaScript", "TypeScript", "SQL"],
-    frontend: ["React.js", "HTML5", "CSS3"],
+    frontend: ["React.js", "Vite", "Tailwind CSS", "HTML5", "CSS3"],
     backend: ["Node.js", "Express.js", "FastAPI", "REST APIs"],
-    aiAndData: ["PyTorch", "TensorFlow.js", "Scikit-learn", "Pandas", "NumPy", "Matplotlib", "NLP"],
+    aiAndData: ["Google Gemini API", "PyTorch", "TensorFlow.js", "Scikit-learn", "Pandas", "NumPy", "Matplotlib", "NLP"],
     databases: ["PostgreSQL", "MongoDB", "SQL"],
   },
   launchedProjects: [
+    "Brandix — AI Brand Intelligence Platform",
     "National Governance Intelligence Grid (NGIG)",
     "Aiva — AI Interview Coach",
   ],
   certifications: ["GeeksForGeeks Campus Representative — Technical Team Member"],
-  status: "Hackathon Finalist @ Aarohan 2.0 (Top 20 / 300+ teams)",
+  achievements: [
+    "🥇 1st Place Winner @ Forge Pre-Hackathon x Inkloom Art (built Brandix)",
+    "🏅 Hackathon Finalist @ Aarohan 2.0 (Top 20 / 300+ teams)",
+  ],
   openTo: "Software Engineering Internships — Summer 2027",
 };
 ```
 
 <br/>
 
+## 🏆 Achievements
+
+| Achievement | Event | Project |
+|---|---|---|
+| 🥇 **1st Place Winner** | Forge Pre-Hackathon x Inkloom Art | [Brandix](https://github.com/tanvi-bhageshwar/brandix) |
+| 🏅 **Top 20 Finalist** (300+ teams) | Aarohan 2.0 | [Aiva — AI Interview Coach](https://github.com/tanvi-bhageshwar/aiva-ai-interview-coach) |
+
+<br/>
+
 ## 🚀 Featured Projects
+
+### 🎨 Brandix — AI Brand Intelligence Platform *(🥇 1st Place @ Forge Pre-Hackathon x Inkloom Art)*
+> A multi-stage AI reasoning pipeline that transforms raw startup ideas into complete, highly differentiated brand identities, strategic positioning, visual design systems, and exportable brand specifications. Built as a full-stack "fractional Chief Brand Officer" powered by Google Gemini.
+
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=tanvi-bhageshwar&repo=brandix&theme=nord&border_color=7dd3fc&title_color=7dd3fc" />
+
+**Six-stage brand strategy pipeline:**
+
+| Stage | What it does |
+|---|---|
+| 1. Discover | Root problem extraction, audience archetypes, strategic calibration prompts |
+| 2. Position | Category definition, 10x wedge & differentiator, positioning statement and pillars |
+| 3. Shape | Naming across five linguistic archetypes, personality pillars, taglines |
+| 4. Visualize | Typography pairings, semantic color tokens, live interactive component playground |
+| 5. Challenge | Cliché detection plus a Growth Architect vs. Venture Skeptic debate arena |
+| 6. Deliver | Executive brand spec, voice-in-action scenarios, launch copy, and exports |
+
+**Highlights**
+- 🧠 Multi-model Gemini cascade (`gemini-2.5-flash`, `gemini-flash-latest`, and more) with a semantic offline fallback generator for resilience
+- 📄 Client-side vector **Brand Book PDF** export built with jsPDF (swatches, typography, scenarios, audit metrics)
+- 💾 Machine-readable **Brand Kit (.json)** export for engineering and design-token workflows
+- 🌗 Dual theme system: Dark Titanium and Archival Paper
+- 📋 One-click Markdown copy and a clean print view
+
+| Layer | Technology |
+|---|---|
+| Frontend | React 19, TypeScript, Vite, Tailwind CSS v4, Motion, Lucide |
+| Backend | Express, TSX |
+| AI Engine | Google Gemini via `@google/genai` (multi-model cascade + offline fallback) |
+| Export | jsPDF |
+
+🔗 [Live Demo](https://brandix.onrender.com/) · [Code](https://github.com/tanvi-bhageshwar/brandix)
+
+<br/>
 
 ### 🛡️ National Governance Intelligence Grid (NGIG)
 > Scalable, distributed AI platform integrating fragmented government datasets for real-time crisis detection and fraud monitoring — full-stack React/TypeScript frontend with high-throughput Node.js + FastAPI REST APIs, using NLP clustering and anomaly detection to surface high-risk governance alerts.
@@ -85,7 +132,7 @@ const tanvi = {
 
 **Frontend**
 <br/>
-<img src="https://skillicons.dev/icons?i=react,html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,html,css&theme=dark" />
 
 **Backend & Infra**
 <br/>
